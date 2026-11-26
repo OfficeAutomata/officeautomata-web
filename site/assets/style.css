@@ -1,0 +1,646 @@
+@import url('https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;600;700;800&display=swap');
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Maven Pro',system-ui,sans-serif;font-size:17px;line-height:1.6;color:#333;background:#fff}
+img,video,iframe{max-width:100%;height:auto}
+a{color:#0b5cab}
+h1,h2,h3,h4,h5,h6{line-height:var(--hlh,1.2);color:var(--h,#222);margin:0 0 .6em}
+h1{font-size:min(var(--h1s,2.4rem),9vw)}
+h2{font-size:min(var(--h2s,2rem),8vw)}
+h3{font-size:min(var(--h3s,1.5rem),7vw)}
+h4{font-size:min(var(--h4s,1.25rem),6vw)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.bar{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08)}
+.site-header .bar{min-height:72px}
+.brand{font-weight:800;font-size:1.3rem;text-decoration:none;color:#222;display:flex;align-items:center}
+.brand img{height:44px;width:auto}
+nav .nav,nav .nav ul{list-style:none;margin:0;padding:0}
+nav .nav{display:flex;gap:6px;align-items:center}
+nav .nav li{position:relative}
+nav .nav a,.nav-label{display:block;padding:10px 14px;text-decoration:none;color:#222;font-weight:600;cursor:pointer}
+nav .nav a:hover,nav .nav a[aria-current]{color:#0b5cab}
+nav .nav .has-sub>.nav-label::after{content:" \25BE";font-size:.8em}
+nav .nav li ul{display:none;position:absolute;left:0;top:100%;min-width:230px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.12);border-radius:8px;padding:6px 0}
+nav .nav li:hover>ul,nav .nav li:focus-within>ul{display:block}
+nav .nav li ul a{font-weight:500}
+nav .nav a.nav-cta{color:#fff;padding:10px 22px;margin-left:8px}
+.nav-toggle{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer}
+
+/* layout built from Divi */
+.et_pb_section{padding:50px 0}
+.et_pb_row{display:flex;flex-wrap:wrap;gap:30px;align-items:center;margin:0 0 20px}
+.et_pb_column{flex:var(--w,1) 1 0;min-width:0}
+.et_pb_section>.wrap>.et_pb_row{max-width:100%}
+.et_pb_text p{margin:0 0 1em}
+.et_pb_text ul,.et_pb_text ol{padding-left:1.3em}
+.et_pb_image img{display:inline-block}
+.et_pb_blurb{margin-bottom:20px}
+.blurb-img img{max-height:90px;width:auto;margin-bottom:10px}
+.et_pb_cta{padding:30px;border-radius:12px;margin-bottom:20px}
+.et_pb_circle_counter{text-align:center}
+.et_pb_circle_counter .num{font-size:2.4rem;font-weight:800;color:#0b5cab}
+.spacer{height:30px}
+hr{border:0;border-top:1px solid #ddd;margin:24px 0}
+.video{position:relative;margin:0 0 20px}
+.video iframe,.video video{width:100%;aspect-ratio:16/9;border:0}
+details{border:1px solid #e3e3e3;border-radius:8px;margin:0 0 10px;padding:0 16px}
+summary{cursor:pointer;font-weight:700;padding:14px 0}
+.tab-nav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid #eee;margin-bottom:16px}
+.tab-nav button{border:0;background:none;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;border-bottom:3px solid transparent}
+.tab-nav button[aria-selected=true]{border-bottom-color:#ffcb2d}
+.pricing{display:flex;flex-wrap:wrap;gap:20px}
+.price-card{flex:1 1 240px;border:1px solid #e3e3e3;border-radius:12px;padding:24px;text-align:center}
+.price{font-size:2rem;font-weight:800}
+.social{display:flex;gap:12px;flex-wrap:wrap}
+
+/* buttons */
+.btn{display:inline-block;padding:12px 28px;border-radius:100px;background:#ffcb2d;color:#222;font:inherit;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+.et_pb_button_wrap{margin:10px 0}
+.nav .btn{padding:10px 22px}
+
+/* forms */
+.et_pb_contact_form{padding:24px;border-radius:12px}
+.et_pb_contact_form .fields{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px}
+.field{flex:1 1 100%}
+.field.half{flex:1 1 calc(50% - 7px)}
+.field label:first-child{display:block;font-weight:600;margin-bottom:4px}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field textarea,.field select{width:100%;padding:12px;border:1px solid #ccc;border-radius:6px;font:inherit}
+.opt{display:inline-block;margin-right:14px}
+
+/* articles + blog */
+.article{max-width:820px;padding-top:40px;padding-bottom:60px}
+.article .meta{color:#777}
+.post-list{display:grid;gap:24px}
+.post-card{border:1px solid #e8e8e8;border-radius:10px;padding:20px}
+.post-card h3{margin-bottom:4px}
+.post-card time{color:#888;font-size:.9rem}
+
+/* Home hero: more room between the copy and the image, and a calmer text block. */
+.page-top-section .et_pb_row{gap:60px}
+.page-top-section-heading h1{letter-spacing:.01em;margin-bottom:.5em}
+.page-top-section-desc{font-size:clamp(17px,1.6vw,20px)!important;line-height:1.55!important;max-width:32em;margin-bottom:28px}
+.page-top-section-desc p{margin:0}
+
+/* Page hero. Divi sets this section's text to white; the matching background lived in the child
+   theme stylesheet, which isn't in the export, so use the logo navy. */
+.et_pb_section.inner-banner{background:linear-gradient(135deg,#354e6c 0%,#1d2b40 100%);color:#fff;min-height:0!important;padding:70px 0}
+.inner-banner h1,.inner-banner h2,.inner-banner h3,.inner-banner h4{color:#fff}
+.inner-banner .et_pb_column[style^="--w:1.0000"]>*{max-width:820px}
+.inner-banner a:not(.btn){color:#ffcb2d}
+
+/* partner logos */
+.logo-strip{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:40px;padding:20px 0}
+.logo-strip img{max-height:70px;max-width:160px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.8;transition:.2s}
+.logo-strip a:hover img{filter:none;opacity:1}
+.req{color:#c0392b}
+fieldset.field{border:0;padding:0;margin:0}
+fieldset.field legend{font-weight:600;margin-bottom:4px}
+.site-form{background:#f4f6fb;margin:20px 0}
+
+/* footer */
+.site-footer{background:#1d2433;color:#cfd6e4;padding:40px 0 20px;margin-top:40px;font-size:.95rem}
+.site-footer .footer-cols{align-items:flex-start;flex-wrap:wrap;gap:30px}
+.site-footer .footer-cols>div{flex:1 1 160px;display:flex;flex-direction:column;gap:6px}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.site-footer a{color:#cfd6e4;text-decoration:none}
+.site-footer a:hover{color:#ffcb2d}
+.site-footer address{font-style:normal}
+.site-footer .copyright{margin-top:24px;padding-top:16px;border-top:1px solid #333c50;font-size:.85rem}
+.site-footer p{margin:0}
+
+/* ======================================================================
+   Layout system. Applied on top of the Divi markup so every page follows the same rules:
+   readable line length, a consistent vertical rhythm, aligned card grids, and
+   enough contrast on dark sections.
+   ====================================================================== */
+:root{--measure:760px;--ink:#1f2633;--body:#3d4757;--muted:#5d6878;--tint:#f1f2f9;--accent:#ffcb2d;--navy:#354e6c}
+body{color:var(--body)}
+h1,h2,h3,h4,h5,h6{color:var(--h,var(--ink))}
+.et_pb_section{padding:72px 0}
+.et_pb_section+.et_pb_section{padding-top:24px}
+.et_pb_section.inner-banner+.et_pb_section,.et_pb_section.on-dark+.et_pb_section{padding-top:72px}
+.et_pb_row{gap:40px;margin:0 0 40px}
+.et_pb_row:last-child{margin-bottom:0}
+.et_pb_text p,.et_pb_text li{line-height:1.7}
+.et_pb_text>*:last-child{margin-bottom:0}
+
+/* 1. Line length. Full-width text blocks are capped at a readable measure and centred as a block;
+      long paragraphs inside them read left-aligned (the build tags them .long). */
+.et_pb_column[style^="--w:1.0000"]>.et_pb_text:not(:has(form,table,iframe,img)){max-width:var(--measure);margin-left:auto;margin-right:auto;width:100%}
+.et_pb_text p.long{text-align:left!important}
+.page-block-dec{text-align:center}
+.page-block-dec p strong{font-weight:600}
+
+/* 2. Lists: always a left-aligned block. In centred contexts the block itself is centred so
+      bullets/numbers stay next to their text. The editor's inline text-align on <li> is ignored. */
+li[style*="text-align"]{text-align:left!important}
+.et_pb_text ul,.et_pb_text ol{padding-left:1.4em;margin:0 0 1.2em}
+.ta-center:not(.has-long) ul,.ta-center:not(.has-long) ol,.et_pb_blurb ul,.et_pb_blurb ol{display:inline-block;text-align:left}
+li{margin:.25em 0}
+
+/* 3. Rows. Columns top-align by default; image-beside-text rows and heroes centre vertically. */
+.et_pb_row{align-items:flex-start}
+.et_pb_column{display:flex;flex-direction:column}
+.row-media,.inner-banner .et_pb_row,.page-top-section .et_pb_row{align-items:center;gap:60px}
+.row-media .et_pb_image img{border-radius:12px}
+
+/* 4. Card grids (blurbs / CTAs side by side): equal heights, icons in a fixed-height slot so
+      titles line up, buttons pinned to the bottom. */
+.row-cards{align-items:stretch}
+.row-cards>.et_pb_column>.et_pb_image{height:130px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.row-cards>.et_pb_column>.et_pb_image img{max-height:130px;width:auto;object-fit:contain}
+.row-cards>.et_pb_column>.et_pb_cta,.row-cards>.et_pb_column>.et_pb_blurb:only-of-type{flex:1}
+.et_pb_blurb .blurb-img{height:100px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:14px}
+.et_pb_blurb .blurb-img img{max-height:100px;margin:0}
+.et_pb_column>.et_pb_button_wrap:last-child{margin-top:auto;padding-top:12px}
+.et_pb_cta{display:flex;flex-direction:column}
+.et_pb_cta>.btn{margin-top:auto;align-self:flex-start}
+
+/* 5. Callouts: short one-line statements in a row (also the theme's .box-design). */
+.row-callouts{align-items:stretch;gap:24px}
+.row-callouts>.et_pb_column>.et_pb_text,.box-design{flex:1;background:var(--tint);border-left:4px solid var(--accent);border-radius:10px;
+  padding:22px 24px;text-align:left!important;display:flex;align-items:center;font-weight:500;color:var(--ink);margin:0;max-width:none}
+.row-callouts p,.box-design p{margin:0;text-align:left!important}
+
+/* 6. Dark sections: light text with sufficient contrast (WCAG AA on #354e6c). */
+.on-dark{color:#e6ecf4}
+.on-dark h1,.on-dark h2,.on-dark h3,.on-dark h4,.on-dark h5,.on-dark h6{color:#fff}
+.on-dark a:not(.btn){color:var(--accent)}
+.on-dark .et_pb_text,.on-dark .et_pb_blurb,.on-dark li,.on-dark p{color:inherit}
+.on-dark .et_pb_text[style*="color"]{color:#e6ecf4!important}
+
+/* 6b. Buttons: dark text on the brand yellow (the theme used white, 1.5:1 contrast). */
+.btn,.btn:hover,a.btn.solid-yellow-round-button,.solid-yellow-round-button,.et_pb_contact_form button[type=submit]{
+  color:var(--ink)!important;background:var(--accent)!important;border:0!important}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #0b5cab;outline-offset:2px}
+.border-yellow-round-button{color:var(--ink)!important}
+
+/* 6c. Measure everywhere text spans a full-width column: paragraphs, lists, tabs, accordions. */
+.et_pb_column[style^="--w:1.0000"] :is(.et_pb_text,.et_pb_tabs,.et_pb_accordion,.et_pb_blurb)>:is(p,ul,ol,h2,h3,h4,h5,blockquote),
+.et_pb_column[style^="--w:1.0000"] :is(.tab-pane,details>div)>:is(p,ul,ol){max-width:var(--measure);margin-left:auto;margin-right:auto}
+.et_pb_column[style^="--w:1.0000"]>:is(.et_pb_tabs,.et_pb_accordion){max-width:calc(var(--measure) + 80px);margin-left:auto;margin-right:auto;width:100%}
+.article p,.article li{max-width:72ch}
+.et_pb_text ul,.et_pb_text ol{box-sizing:border-box}
+.et_pb_column[style^="--w:1.0000"] .et_pb_text>:is(ul,ol){display:block}
+a{overflow-wrap:anywhere}
+.post .meta,.post-card time{color:#5d6878}
+
+/* 6d. Long paragraphs anywhere: left-aligned, capped at a comfortable line length. */
+p.long,.et_pb_column p.long{text-align:left!important;max-width:68ch!important}
+.ta-center p.long,.page-block-dec p.long,[style*="text-align:center"]>p.long{margin-left:auto;margin-right:auto}
+
+/* 6e. Editor-applied white text only belongs on dark or image backgrounds. */
+.et_pb_section:not(.on-dark):not(.inner-banner):not([style*="background-image"]) .et_pb_row:not([style*="background-image"]):not(.on-dark)
+  .et_pb_column:not(.on-dark) :is(.et_pb_text,.et_pb_accordion,.et_pb_blurb):not(.on-dark) [style*="color: #ffffff"],
+.et_pb_section:not(.on-dark):not(.inner-banner):not([style*="background-image"]) .et_pb_row:not([style*="background-image"]):not(.on-dark)
+  .et_pb_column:not(.on-dark) :is(.et_pb_text,.et_pb_accordion,.et_pb_blurb):not(.on-dark) [style*="color: #fff;"]{color:inherit!important}
+.accordion-plain{margin:0 0 20px}
+
+/* 7. List items always read left-aligned, even when the surrounding block is centred. */
+.et_pb_text li,.et_pb_blurb li{text-align:left!important}
+.ta-center ul,.ta-center ol,.has-long ul,.has-long ol{display:inline-block;max-width:100%}
+.et_pb_text:has(> ul, > ol)[style*="center"]>ul,.et_pb_text:has(> ul, > ol)[style*="center"]>ol{display:inline-block}
+
+/* 8. Image + text rows: the text column reads as one left-aligned unit (headings included). */
+.row-media .et_pb_text,.row-media .et_pb_text :is(h1,h2,h3,h4,p){text-align:left!important}
+.row-media .et_pb_text h2{font-size:min(var(--h2s,2rem),2.1rem)}
+
+/* 9. Four-up card grids get tighter cards and smaller titles so long words fit. */
+.row-cards.cols-4{gap:20px}
+.row-cards.cols-4 .et_pb_cta{padding:22px 20px}
+.row-cards.cols-4 .et_pb_cta h3,.row-cards.cols-4 .et_pb_blurb h4{font-size:1.15rem;hyphens:auto;overflow-wrap:break-word}
+.row-cards .et_pb_cta{border-radius:12px}
+
+/* 10. Form controls never overflow their container. */
+.et_pb_contact_form{max-width:100%;box-sizing:border-box}
+.et_pb_contact_form .fields{min-width:0}
+.et_pb_contact_form .field{min-width:0}
+.et_pb_contact_form :is(input,textarea,select):not([type=radio]):not([type=checkbox]):not([type=file]){width:100%!important;max-width:100%;box-sizing:border-box;margin:0}
+
+/* 11. Tablet: four-up grids become two-up instead of squeezing. */
+@media (min-width:768px) and (max-width:1100px){
+  .row-cards.cols-4{flex-wrap:wrap}
+  .row-cards.cols-4>.et_pb_column{flex:1 1 calc(50% - 20px)}
+}
+/* Divi per-device visibility (disabled_on). Breakpoints match Divi: phone <768, tablet 768-980. */
+@media (max-width:767px){.hide-phone{display:none!important}}
+@media (min-width:768px) and (max-width:980px){.hide-tablet{display:none!important}}
+@media (min-width:981px){.hide-desktop{display:none!important}}
+
+@media (max-width:900px){
+  .et_pb_row{flex-direction:column;align-items:stretch}
+  .et_pb_column{flex:1 1 auto;width:100%}
+  .nav-toggle{display:block}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 8px 16px rgba(0,0,0,.1)}
+  body.nav-open nav{display:block}
+  nav .nav{flex-direction:column;align-items:stretch;padding:8px 0}
+  nav .nav li ul{display:block;position:static;box-shadow:none;padding-left:16px}
+  .site-header .bar{position:relative}
+  .field.half{flex-basis:100%}
+}
+
+/* ---- original site custom CSS ---- */
+500;600;669;700;800;900&display=swap');
+body{
+	font-family: 'Maven Pro', sans-serif;
+}
+
+@media (min-width:768px){
+.gfield_radio, .gs-inline {
+    display: flex;
+}
+.gfield_radio li {
+    margin-right: 10px !important;
+}
+.gs-inline label {
+    padding-top: 10px;
+    padding-right: 15px;
+}
+.gs-inline .ginput_container.ginput_container_radio {
+    margin-top: 0 !important;
+}
+}
+
+/*h1, h2, h3, h4{
+	font-weight: 700
+}
+h5, h6{
+	font-weight: 600
+}*/
+.solid-yellow-round-button {
+    border: none;
+    color: #fff;
+    background: #FFCB2D;
+    border-radius: 100px;
+	box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+}
+.solid-yellow-round-button:hover {
+    border: none;
+    color: #fff;
+    background: #FFCB2D;
+    border-radius: 100px;
+	box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+}
+.border-yellow-round-button {
+    border: 2px solid #ffcb2c !important;
+    color: #ffcb2c;
+    background: transparent;
+    border-radius: 100px;
+	box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.gform_button{
+	    border: none;
+    color: #fff;
+    background: #FFCB2D;
+    border-radius: 100px;
+	box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+	padding: 10px 26px;
+    font-size: 17px !important;
+    font-weight: 600;
+}
+.et_pb_slider .et_pb_slide {
+    background-color: transparent;
+}
+/*#et-secondary-nav .menu-item-has-children>a:first-child:after, #top-menu .menu-item-has-children>a:first-child:after {
+    font-family: ETmodules;
+    content: "3";
+    font-size: 16px;
+    position: absolute;
+    right: -4px;
+    top: 11px;
+    font-weight: 800;
+}*/
+.gfield input {
+    border-color: #eee;
+    padding: 13px !important;
+    border-radius: 6px;
+    box-shadow: 0 0 13px -8px #888;
+}
+#top-menu a {
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 15px!important;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+footer.et-l.et-l--footer a {
+    color: #333;
+    font-weight: 500;
+}
+footer .et_pb_section h4 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+.gs_logo_single img {
+    box-shadow: 0 0 12px -8px #000;
+    margin: 40px 5px;
+    border-radius: 12px;
+}
+.gs_logo_single {
+    padding: 0 10px;
+}
+
+@media (min-width: 981px){
+/*.et_pb_gutters3 .et_pb_column_1_3, .et_pb_gutters3.et_pb_row .et_pb_column_1_3 {
+    width: 32.66% !important;
+}
+	.et_pb_gutters3 .et_pb_column, .et_pb_gutters3.et_pb_row .et_pb_column {
+    margin-right: 1% !important;
+}
+.et_pb_gutters3 .et_pb_column_1_4, .et_pb_gutters3.et_pb_row .et_pb_column_1_4 {
+    width: 23%;
+}
+	.et_pb_gutters3 .et_pb_column, .et_pb_gutters3.et_pb_row .et_pb_column {
+    margin-right: 2.5%;
+}
+	.et_pb_row .et_pb_column.et-last-child, .et_pb_row .et_pb_column:last-child, .et_pb_row_inner .et_pb_column.et-last-child, .et_pb_row_inner .et_pb_column:last-child {
+    margin-right: 0 !important;
+}*/
+}
+div.et_pb_section.et_pb_section_0_tb_footer {
+    background-size: 100%;
+	    padding: 220px 0 20px;
+}
+footer.et-l.et-l--footer {
+    background: transparent;
+	margin-top:0 
+}
+.YouTubePopUp-Wrap {
+    background-color: rgba(48, 78, 112, 0.96);
+}
+.YouTubePopUp-Wrap iframe{
+	border: 4px solid #fff !important
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post {
+	border: 1px solid #ccc;
+	padding: 35px;
+	border-radius: 10px;
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post:hover {
+	background-color: #f0f1f4;
+}
+
+#kd_blog_listing {
+	margin: 0 auto;
+	max-width: 780px;
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post .entry-title a {
+	font-size: 22px;
+	color: #0d0d0d;
+	line-height: 32px;
+}
+
+.single-post .kd_blog_listing .post-meta,
+.kd_blog_listing.et_pb_posts .et_pb_post .post-meta {
+	border-bottom: 1px dashed #2f4e6f;
+	margin-bottom: 20px;
+}
+
+.single-post .kd_blog_listing .post-meta::before,
+.kd_blog_listing.et_pb_posts .et_pb_post .post-meta::before {
+	content: "f073";
+	font-family: FontAwesome;
+	font-style: normal;
+	font-weight: normal;
+	text-decoration: inherit;
+	color: #ffcb2c;
+	margin-right: 10px;
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post .post-meta span {
+	font-size: 16px;
+	color: #0d0d0d;
+	line-height: 26px;
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post .post-content .post-content-inner {
+	font-size: 18px;
+	color: #333;
+	line-height: 26px;
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post .post-content .more-link {
+	font-family: 'Maven Pro',sans-serif;
+	background-color: #ffcb2c;
+	width: 130px;
+	height: 40px;
+	text-align: center;
+	color: #fff;
+	margin-top: 20px;
+	border-radius: 30px;
+	text-transform: capitalize;
+	line-height: 36px;
+	font-size: 18px;
+	font-weight: 700;
+	border: 1px solid #ffcb2c;
+}
+
+.kd_blog_listing.et_pb_posts .et_pb_post .post-content .more-link:hover {
+	background-color: #fff;
+	color: #ffcb2c;
+}
+
+.single-post #main-content > .container {
+	max-width: 735px;
+}
+
+.single-post h1.entry-title {
+	font-size: 26px;
+	color: #0d0d0d;
+	line-height: 36px;
+}
+
+.single-post .kd_blog_listing .post-meta {
+	font-size: 16px !important;
+}
+
+.single-post .kd_blog_listing .entry-content p,
+.single-post .kd_blog_listing .entry-content {
+	font-size: 18px;
+	color: #333;
+	line-height: 28px;
+}
+
+.subscribe_like_share {
+	clear: both;
+	display: inline-block;
+	width: 100%;
+	border-top: 1px dashed #2f4e6f;
+	margin-top: 30px;
+	padding-top: 10px;
+}
+
+.subscribe_like_share .Subscribe-e-mail {
+	position: relative;
+	color: #333;
+	font-size: 16px;
+}
+
+.subscribe_like_share .Subscribe-e-mail:before {
+	content: "f0e0";
+	font-family: FontAwesome;
+	font-style: normal;
+	font-weight: normal;
+	text-decoration: inherit;
+	color: #2f4e6f;
+	margin-right: 10px;
+}
+
+.subscribe_like_share .addtoany_shortcode {
+	float: right;
+	position: relative;
+	color: #333;
+	font-size: 16px;
+}
+
+.subscribe_like_share .addtoany_shortcode a {
+	float: right;
+	position: relative;
+	color: #333;
+	font-size: 16px;
+}
+
+.subscribe_like_share .addtoany_shortcode a:before {
+	content: "f1e0";
+	font-family: FontAwesome;
+	font-style: normal;
+	font-weight: normal;
+	text-decoration: inherit;
+	color: #2f4e6f;
+	margin-right: 10px;
+}
+
+.subscribe_like_share .likebtn-wrapper.lb-style-heartcross {
+	float: right;
+}
+
+.nav-single .nav-previous,
+.nav-single .nav-next {
+	line-height: normal;
+	color: #333;
+	max-width: 270px;
+}
+
+.nav-single .meta-nav {
+	display: block;
+	font-size: 16px;
+	color: #333;
+	font-weight: 500;
+	font-family: "Gotham";
+	vertical-align: middle;
+	width: 100%;
+}
+
+.nav-single .nav-next .meta-nav {
+	text-align: right;
+}
+
+.nav-single .nav-next a,
+.nav-single .nav-previous a {
+	display: block;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 24px;
+	color: #333;
+}
+
+.nav-single .nav-previous .meta-nav::before {
+	background: transparent url('/wp-content/uploads/2020/05/prev.png') no-repeat 0 0;
+	width: 56px;
+	height: 56px;
+	content: "";
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.nav-single .nav-next .meta-nav:after {
+	background: transparent url('/wp-content/uploads/2020/05/next.png') no-repeat 0 0;
+	width: 56px;
+	height: 56px;
+	content: "";
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.single-post .form-submit .et_pb_button {
+	display: inline-block;
+	cursor: pointer;
+	background-color: #ffcb2c;
+	border-color: #ffcb2c;
+	color: #fff;
+	font-weight: bold;
+	font-size: 18px;
+	border-radius: 30px;
+}
+
+.single-post .form-submit {
+	text-align: left;
+}
+
+.single-post .form-submit .et_pb_button:hover {
+	background-color: transparent;
+	color: #ffcb2c;
+}
+
+#comment-wrap .page_title {
+	color: #333;
+	font-size: 16px;
+	text-transform: uppercase;
+	display: inline-block;
+	margin-right: 20px;
+}
+
+#comment-wrap .sortorder {
+	display: inline-block;
+	background-color: #f0f1f4;
+	border: none;
+	padding: 7px 20px 7px 10px;
+	margin-bottom: 20px;
+	border-radius: 10px 3px 3px 10px;
+}
+
+.single-post #myTextarea {
+	margin-top: -90px;
+	display: block;
+	margin-bottom: 70px;
+	margin-left: 27%;
+	border: none;
+	padding: 0;
+}
+
+.single-post #preview {
+	max-width: 80%;
+	margin: 0 auto 50px;
+	padding: 30px;
+	border: 1px solid #ccc;
+	border-radius: 10px;
+}
+
+footer .footer_menus {
+	background-color: transparent !important;
+}
+
+footer .footer_menus ul li {
+	clear: both;
+	display: inline-block;
+	width: 100%;
+}
+
+footer .footer_menus ul li a {
+	font-weight: 500;
+	color: #0d0d0d;
+	font-family: 'Avenir Next';
+	font-size: 18px;
+	padding-bottom: 0;
+	margin-bottom: 7px;
+}
